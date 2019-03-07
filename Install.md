@@ -14,27 +14,27 @@ The project has been developped and tested for both:
 The project isn't particularly ressource heavy, most of the processing power was taken by the Gazebo physics engine.
 All operating rates for ``sp`` nodes are defined as parameters, and can be adjusted if needed.
 
-
 ## Overview
 
-The following tools/packages are required
+### System Requirements
 
 * a working ROS base installation (see http://wiki.ros.org/melodic/Installation/Ubuntu)
 * RVIZ
 * git
 
-
-
-Additionnal python modules:
+### Additionnal python modules
 
 * typing (for static code checks)
 * numpy
 
-Other ROS packages:
+### Other ROS packages
 
 * wuwushrek/sim_cf
 * whoenig/crazyflie_ros
 
+### Optionnally
+
+* **bitcraze/crazyflie-client-python** can be useful to setup real experiments and monitor drones
 
 ## Install script
 
