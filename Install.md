@@ -14,27 +14,27 @@ The project has been developped and tested for both:
 The project isn't particularly ressource heavy, most of the processing power was taken by the Gazebo physics engine.
 All operating rates for ``sp`` nodes are defined as parameters, and can be adjusted if needed.
 
-
 ## Overview
 
-The following tools/packages are required
+### System Requirements
 
 * a working ROS base installation (see http://wiki.ros.org/melodic/Installation/Ubuntu)
 * RVIZ
 * git
 
-
-
-Additionnal python modules:
+### Additionnal python modules
 
 * typing (for static code checks)
 * numpy
 
-Other ROS packages:
+### Other ROS packages
 
 * wuwushrek/sim_cf
 * whoenig/crazyflie_ros
 
+### Optionnally
+
+* **bitcraze/crazyflie-client-python** can be useful to setup real experiments and monitor drones
 
 ## Install script
 
@@ -61,7 +61,7 @@ sudo apt install libopencv-dev ros-melodic-cv-bridge
 # Don't forget to init rosdep if doing a fresh install
 
 # PYTHON DEPS
-pip install --user matplotlib numpy typing tkinter
+pip install --user matplotlib numpy typing
 
 # Workspace
 source /opt/ros/melodic/setup.bash
@@ -89,7 +89,7 @@ sudo apt-get install protobuf-compiler libgoogle-glog-dev libeigen3-dev libxml2-
 cd sim_cf/
 git submodule update --init --recursive
 # build sitl
-cd crazyflie-firmware/sitl-make
+cd crazyflie-firmware/sitl_make
 mkdir build
 cd build
 cmake ..
@@ -101,6 +101,9 @@ git clone https://github.com/Arpafaucon/sp.git
 
 catkin build
 # re-source ROS setup after changes
+# those two setup files should be sourced automatically in .bashrc if you plan a heavy work with ROS
+# see http://wiki.ros.org/catkin/Tutorials/create_a_workspace
+# and http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
 source /opt/ros/melodic/setup.bash
 source ~/rosws/devel/setup.bash
 
