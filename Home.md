@@ -1,6 +1,4 @@
-# Super-Projet - multi-Crazyflie zone surveillance
-
-## Presentation
+# Super-Projet - multi-agent zone surveillance
 
 ## Demonstration
 
