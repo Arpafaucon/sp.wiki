@@ -10,7 +10,7 @@ In mixed setups, there is one real drone, and simulated ones. There is a `.launc
 - Set that values in `sp_core/params/global.yaml` under `mate/num_drones_total`
 - Check other parameters in the same file, especially `mate/flight_altitude` and all spin rates.
 - If needed, change the map in `sp_core/launch/map.launch`
-- Note the HW ID of the real drone. If HW address is 0xE7E7E7E70**n**, then real_id=n
+- Note the HW ID of the real drone. If HW address is `0xE7E7E7E70n`, then real_id=n
 
 
 ## Setup
