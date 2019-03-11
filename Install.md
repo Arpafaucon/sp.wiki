@@ -79,7 +79,7 @@ cd ..
 # ===========
 # sim_cf
 git clone https://github.com/wuwushrek/sim_cf.git
-#f ollow installation instructions from README
+# follow installation instructions from README
 # currently:
 # 
 # Basic dependencies

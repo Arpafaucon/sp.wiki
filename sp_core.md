@@ -1,5 +1,4 @@
-# SP_Core
-
+# sp_core
 
 ## Description
 
