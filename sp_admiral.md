@@ -9,7 +9,7 @@ To do so, the node updates an internal **score map** : a grid map in which each 
 At a fixed rate, the node performs an optimisation pass to determine optimal targets for all active drones. It uses a custom **simulated annealing**
 
 
-## Visual 
+## Outputs
 
 ![Admiral Orders](img/rviz_admiral1.gif)
 
@@ -21,4 +21,3 @@ You can see on the image above
 - red cones : current sight areas
 - green cones: target sight areas
 - [A, B, C, D]: active drone ids
-- 
