@@ -30,6 +30,7 @@ rosrun crazyflie_gazebo run_cfs.sh 4
 
 # linking previous process and spawning models
 # script will detect a valid URI for the drone if it exists
+# If a valid UIR is found, press <ENTER> to proceed
 rosrun sp_mate setup_mix14.sh n
 
 # client (better to have it started last, in case any of the previous steps fails)
