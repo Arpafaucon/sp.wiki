@@ -8,12 +8,12 @@ To do so, the node updates an internal **score map** : a grid map in which each 
 
 At a fixed rate, the node performs an optimisation pass to determine optimal targets for all active drones. It uses a custom **simulated annealing**
 
-
 ## Outputs
 
 ![Admiral Orders](img/rviz_admiral1.gif)
 
 You can see on the image above
+
 - the occupancy grid of the area
 - the score map:
   - blue : low score, cell was recently observed

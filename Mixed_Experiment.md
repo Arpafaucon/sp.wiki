@@ -12,7 +12,6 @@ In mixed setups, there is one real drone, and simulated ones. There is a `.launc
 - If needed, change the map in `sp_core/launch/map.launch`
 - Note the HW ID of the real drone. If HW address is `0xE7E7E7E70n`, then real_id=n
 
-
 ## Setup
 
 All commands below must be issued in **separate** terminal tabs / panes / windows. 
@@ -64,6 +63,7 @@ rosrun sp_core demo_mix.bash
 ## Cleanup
 
 First, land all drones by issuing:
+
 ```sh
 rosservice call /sp/active_target 0
 ```
