@@ -9,6 +9,7 @@ The room must be equipped with 6-8 Loco anchors (=beacons), in the setup describ
 ## LIX Setup
 
 We have 8 anchors, setup in TDoA. The resulting precision is on average:
+
 - ~5 cm horizontally
 - ~15cm vertically
 

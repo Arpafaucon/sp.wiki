@@ -1,30 +1,15 @@
 # Super-Projet - multi-agent zone surveillance
 
-## welcome
+## Overview
 
-[![Simulation demo video](https://img.youtube.com/vi/HivgX3iqf3A/0.jpg)](https://youtu.be/HivgX3iqf3A)
+`SP` is a personal project based on planning and controlling the motion of a team of surveillance drone over an AREA. 
 
-welcome to the `SP` project wiki!
+It has been built using ROS, and tested both on full-simulation (Gazebo) environment as well as mixed simulation-reality ones.
 
-## Table of contents
+## Results
 
-### General concepts
+### Simulation-only
 
-- [Settings](Settings.md)
-- [Details on the LIX experiment room](LIX_room.md)
-- [Loco Positioning System](loco_Positioning_System.md)
+<!-- [![Simulation demo video](https://img.youtube.com/vi/HivgX3iqf3A/0.jpg)](https://youtu.be/HivgX3iqf3A) -->
+[![Simulation demo video](https://img.youtube.com/viJajsKOvQKWU/0.jpg)](https://youtu.be/JajsKOvQKWU)
 
-### Nodes overviews
-
-- [Core](sp_core.md)
-- [Admiral](sp_admiral.md)
-- [Captain](sp_captain.md)
-- [Crazyflie model](sp_crazyflie_gazebo.md)
-
-### User Guides
-
-- [Install](Install.md)
-- [Simulation-only Environment](Simulation_Experiment.md)
-- [Mixed Environment (Real+Simulated drones)](Mixed_Experiment.md)
-
-### Results

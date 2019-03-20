@@ -2,7 +2,7 @@
 
 - [Settings](Settings.md)
 - [Details on the LIX experiment room](LIX_room.md)
-- [Loco Positioning System](loco_Positioning_System.md)
+- [Loco Positioning System](Loco_Positioning_System.md)
 
 # Nodes overviews
 
