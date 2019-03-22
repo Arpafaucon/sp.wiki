@@ -6,6 +6,12 @@
 
 It has been built using ROS, and tested both on full-simulation (Gazebo) environment as well as mixed simulation-reality ones.
 
+Performance evaluation is made by monitoring the system response to the two following actions:
+
+- request to have N drones in active surveillance state
+- register one faulty drone
+
+
 ## Results
 
 ### Simulation-only
