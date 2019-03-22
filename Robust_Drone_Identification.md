@@ -3,9 +3,9 @@
 By design, all drones connected to the `crazyflie_server` are given a unique namespace (`cf<X>`) that doesn't change during the experiment.
 However, as drones get swapped during the experiment sequence, relying only on this denomination introduces complexity and poor robustness.
 
-That problem is dealt with by introducing an abstraction: **'active drones'**. 
+That problem is dealt with by introducing an abstraction: **'active drones'**.
 
-> An **active drone** is an abstraction representing a drone currently flying and available for surveillance. 
+> An **active drone** is an abstraction representing a drone currently flying and available for surveillance.
 >
 > In contrary, drones on the floor, taking off or landing, are not available for surveillance missions, and called **passive**.
 
