@@ -2,15 +2,18 @@
 
 ## Overview
 
-`SP` is a personal project based on planning and controlling the motion of a team of surveillance drone over an AREA. 
+`SP` is a personal project based on planning and controlling the motion of a team of surveillance drone over an area. 
 
 It has been built using ROS, and tested both on full-simulation (Gazebo) environment as well as mixed simulation-reality ones.
 
-Performance evaluation is made by monitoring the system response to the two following actions:
+Performance evaluation is made by monitoring the system response two faults in two phases:
 
-- request to have N drones in active surveillance state
-- register one faulty drone
+- **static phase**: planning is inactive, no target orders are issued. 
+  
+  In this phase, a good-performing system should react to faults with a minimal amount of takeoffs/landings, and minimal changes in the allocation table
+- **dynamic phase**: planning is active, drones are moving to targets.
 
+  A good performing system should minimize takeoffs/landings, and trajectory changes. All operations should be performed without collisions between flying drones.
 
 ## Results
 

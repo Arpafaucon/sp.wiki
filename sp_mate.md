@@ -57,3 +57,11 @@ Then:
 - `#1` is prioritary, and will follow its path
 - `#2` is menacing to collide with `#1`. It will stop for now, and will move again when `#1` leave `#2`'s safety area
 - `#3` can move freely as nothing is in its safety area
+
+### Remarks
+
+This procedure **is far from perfect**, and could be improved a lot. See for example this article: [Trajectory Planning for Quadrotors Swarms](http://act.usc.edu/publications/Hoenig_TRO2018.pdf).
+
+Two drones will be blocked if they near each other from opposite directions. The way path are computed in `captain` node (minimize travel distance) makes however this scenario unlikely.
+
+It has a form of elegance, as it could be implemented in decentralized system: to take a decision, one drone only needs its own path and the positions of other drones.
