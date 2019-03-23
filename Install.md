@@ -21,7 +21,8 @@ All operating rates for ``sp`` nodes are defined as parameters, and can be adjus
 * a working ROS base installation (see http://wiki.ros.org/melodic/Installation/Ubuntu)
 * RVIZ
 * git
-
+* git-lfs (needed to download large-sized visuals). Installation instruction [here](https://git-lfs.github.com/).
+  
 ### Additionnal python modules
 
 * typing (for static code checks)
@@ -48,6 +49,8 @@ The following install script was tested on a fresh Ubuntu install.
 
 # SYSTEM DEPS
 sudo apt install git python-pip python-tk
+# should setup git-lfs at this point
+# visit https://git-lfs.github.com/
 
 # ROS INSTALLATION
 # on ubuntu 18

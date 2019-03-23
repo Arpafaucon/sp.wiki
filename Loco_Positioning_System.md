@@ -10,12 +10,16 @@ The room must be equipped with 6-8 Loco anchors (=beacons), in the setup describ
 
 ## LIX Setup
 
+The flying area covered by the nodes is 7.3 x 2.8 x 2.8m.
+
 We have 8 anchors, setup in TDoA. The resulting precision is on average:
 
 - ~5 cm horizontally
 - ~15cm vertically
 
-That should suffice for basic control applications, but we ran into drone crashes when testing position orders in multi-drone setups.
+That is enough for basic control applications, but we ran into drone crashes when testing position orders in multi-drone setups.
+
+We observed that the vertical precision quickly degrades when the drones leave the center of the flying zone.
 
 ## TDoA
 

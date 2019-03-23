@@ -1,9 +1,10 @@
 # Navigation
 
+- [Home](./Home)
+
 ## General concepts
 
 - [Settings](./Settings)
-- [Details on the LIX experiment room](./LIX_room)
 - [Loco Positioning System](./Loco_Positioning_System)
 - [Project architecture](./Architecture)
 - [Robust Drone Identification](./Robust_Drone_Identification)
@@ -25,3 +26,4 @@
 ## Results
 
 - [Simulation-only](./Results_Simulation)
+- [Mixed Reality](./Results_Mixed)

@@ -6,7 +6,7 @@ The captain receives target objectives from `sp_admiral` and process them into c
 
 ![Captain Orders](img/rviz_captain2.gif)
 
-The yellow lines are the trajectories.
+The yellow lines are the output paths.
 
 ## Internals
 
