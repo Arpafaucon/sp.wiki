@@ -1,18 +1,29 @@
-# General concepts
+# Navigation
 
-- [Settings](Settings.md)
-- [Details on the LIX experiment room](LIX_room.md)
-- [Loco Positioning System](Loco_Positioning_System.md)
+- [Home](./Home)
 
-# Nodes overviews
+## General concepts
 
-- [Core](sp_core.md)
-- [Admiral](sp_admiral.md)
-- [Captain](sp_captain.md)
-- [Crazyflie model](sp_crazyflie_gazebo.md)
+- [Settings](./Settings)
+- [Loco Positioning System](./Loco_Positioning_System)
+- [Project architecture](./Architecture)
+- [Robust Drone Identification](./Robust_Drone_Identification)
 
-# User Guides
+## Node overviews
 
-- [Install](Install.md)
-- [Simulation-only Environment](Simulation_Experiment.md)
-- [Mixed Environment (Real+Simulated drones)](Mixed_Experiment.md)
+- [Core](./sp_core)
+- [Admiral](./sp_admiral)
+- [Captain](./sp_captain)
+- [Mate](./sp_mate)
+- [Crazyflie model](./sp_crazyflie_gazebo)
+
+## User Guides
+
+- [Install](./Install)
+- [Simulation-only Environment](./Simulation_Experiment)
+- [Mixed Environment (Real+Simulated drones)](./Mixed_Experiment)
+
+## Results
+
+- [Simulation-only](./Results_Simulation)
+- [Mixed Reality](./Results_Mixed)

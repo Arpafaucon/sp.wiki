@@ -51,6 +51,8 @@ The following install script was tested on a fresh Ubuntu install.
 
 # SYSTEM DEPS
 sudo apt install git python-pip python-tk
+# should setup git-lfs at this point
+# visit https://git-lfs.github.com/
 
 # ROS INSTALLATION
 # on ubuntu 18
