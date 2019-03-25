@@ -21,6 +21,9 @@ All operating rates for ``sp`` nodes are defined as parameters, and can be adjus
 * a working ROS base installation (see http://wiki.ros.org/melodic/Installation/Ubuntu)
 * RVIZ
 * git
+* git lfs : see [the setup guide here](https://git-lfs.github.com/)
+
+> Git LFS is only required to download big-sized visuals (demo videos). Although not recommended, it is (today) possible to clone the repo without LFS installed. LFS files will be represented as text links.
 
 ### Additionnal python modules
 

@@ -13,3 +13,7 @@ It has been built using ROS, and tested both on full-simulation (Gazebo) environ
 <!-- [![Simulation demo video](https://img.youtube.com/vi/HivgX3iqf3A/0.jpg)](https://youtu.be/HivgX3iqf3A) -->
 [![Simulation demo video](https://img.youtube.com/vi/JajsKOvQKWU/0.jpg)](https://youtu.be/JajsKOvQKWU)
 
+### Mixed Reality
+
+The video is ready, and will be uploaded on March 25th.
+
