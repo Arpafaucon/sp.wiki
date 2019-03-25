@@ -51,7 +51,7 @@ roslaunch sp_core rviz.launch
 
 ### Manually
 
-Refer to [The Simulation page](for manual commands).
+Refer to [the Simulation guide](Simulation_Experiment.md) for manual commands.
 
 ### Replicating demo
 
